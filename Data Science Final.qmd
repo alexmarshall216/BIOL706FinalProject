@@ -1,5 +1,6 @@
 ---
-title: "BIOL 706 Final Project"
+title: "Size Change In Response to Climate Change In the Rocky Intertidal Zone"
+github: https://github.com/alexmarshall216/BIOL706FinalProject
 author: "Alex Marshall"
 format: pdf
 execute:
@@ -7,9 +8,13 @@ execute:
   message: false
   echo: false
 editor: visual
-bibliography: references.bib
+bibliography: Data Science Final.bib
 csl: apa-annotated-bibliography.csl
 ---
+
+### Abstract
+
+Climate change has a growingly disruptive impact on marine ecosystems, including vulnerable coastal systems. The rocky intertidal zone, a habitat of extremes in temperature and moisture, is expected to suffer from these impacts as well. To assess some of the changes which may be underway, I examined size class distribution in invertebrates and average maximum annual size in seaweed species in comparison with annual temperature and sea level change in the rocky intertidal zone of Appledore Island in the Gulf of Maine. I hypothesized that average maximum seaweed size would decrease, while the smallest size class for each invertebrate species would make up a greater share of the sampled population, in response to rising temperature and sea level. To determine whether a relationship existed, I used correlation as well as linear regression analysis on each species and environmental factor separately. While none of the pairings yielded relationships which were statistically significant, this may have been more of a product of poor data quality, given that temperature in particular has been shown to impact size in intertidal organisms. Further study should examine species abundance and community composition in relation to these environmental factors, as well as using more site-specific data for sea level rise.
 
 ### Introduction
 
@@ -22,7 +27,7 @@ Appledore Island, found seven miles from the coast of Maine as part of the Isles
 ### Methods
 
 ```{r}
-setwd("C:/Users/alexm/Downloads/RStudio/MERM/BIOL_806_01")
+setwd("C:/Users/alexm/Downloads/RStudio/MERM/BIOL_806_01/BIOL706FinalProject")
 invert_count <- read.csv("sizes_data.csv")
 sea_level <- read.csv("MGS_Sea_Level_Rise_Ticker.csv")
 seaweed <- read.csv("fucus_asco_max_size.csv")
@@ -52,9 +57,9 @@ To compare maximum seaweed length with environmental variables, the left_join() 
 
 ### Results
 
-Measurements of both seaweed and invertebrates showed variation across all species over time. Looking at the percent composition of size classes separately (Fig. 1) and together (Fig. 2) indicate change from year to year for all four species: N. lapillus, M. modiolus, S. balanoides, and M. edulis. Similarly, both Fucus spp. and A. nodosum changed from year to year in the mean of the longest individuals sampled per year, even discounting the notable spike in 2010 A. nodosum (Fig. 3). Just as the dependent variables changed, so too did the environmental factors vary from year to year. Average annual temperature at the Isles of Shoals (Fig. 4) demonstrated some moderate variation over time, while sea level change relative to the year 2000 (Fig. 5) showed a marked positive trend in the 21st century, with most years showing sea level rise rather than fall. 
+Measurements of both seaweed and invertebrates showed variation across all species over time. Looking at the percent composition of size classes separately (Fig. 1) and together (Fig. 2) indicate change from year to year for all four species: N. lapillus, M. modiolus, S. balanoides, and M. edulis. Similarly, both Fucus spp. and A. nodosum changed from year to year in the mean of the longest individuals sampled per year, even discounting the notable spike in 2010 A. nodosum (Fig. 3). Just as the dependent variables changed, so too did the environmental factors vary from year to year. Average annual temperature at the Isles of Shoals (Fig. 4) demonstrated some moderate variation over time, while sea level change relative to the year 2000 (Fig. 5) showed a marked positive trend in the 21st century, with most years showing sea level rise rather than fall.
 
-The variation in dependent and independent variables did not, however, in any case seem to be related. Both A. nodosum and Fucus demonstrated a weak, non-significant relationship with temperature (p=0.123 r=0.331; p=0.2032 r=0.248, Fig 6), and linear regression did not indicate that much of the variance could be explained by temperature (r^2 =0.109; r^2 =0.062). While A. nodosum length did have a moderately strong, significant relationship with sea level change (p=0.015 r=0.500, Fig 7), and regression indicated that a reasonable amount of the variation (r^2 = 0.250) could be explained by sea level change, this may have resulted from the outlier 2010 data, rather than reflecting an actual relationship. At the same time, Fucus length had a weak, non-significant relationship with sea level change (p=0.538 r=0.121, Fig 7) and a low regression value (r^2 =0.015). Size class distribution also demonstrated no significant relationships with either environmental variable. N. lapillus (p=0.107 r=0.381, Fig 8), M. modiolus (p=0.661 r=0.084, Fig 8), S. balanoides (p=0.535 r=0.114, Fig 8), and M. edulis (p=0.184 r=0.241, Fig 8) all had weak, non-significant relationships with temperature, as well as a low amount of variation explained by temperature (r^2 =0.145; 0.007; 0.013; 0.058). Finally, sea level change had a weak, non-significant relationship with size class in N. lapillus (p=0.504 r=0.163, Fig 9), M. modiolus (p=0.847 r=-0.037, Fig 9), S. balanoides (p=0.471 r=0.132, Fig 9), and M. edulis (p=0.796 r=0.048, Fig 9) and explained little of the variation in distribution (r^2 =0.026; 0.001; 0.017; 0.002).
+The variation in dependent and independent variables did not, however, in any case seem to be related. Both A. nodosum and Fucus demonstrated a weak, non-significant relationship with temperature (p=0.123 r=0.331; p=0.2032 r=0.248, Fig 6), and linear regression did not indicate that much of the variance could be explained by temperature (r\^2 =0.109; r\^2 =0.062). While A. nodosum length did have a moderately strong, significant relationship with sea level change (p=0.015 r=0.500, Fig 7), and regression indicated that a reasonable amount of the variation (r\^2 = 0.250) could be explained by sea level change, this may have resulted from the outlier 2010 data, rather than reflecting an actual relationship. At the same time, Fucus length had a weak, non-significant relationship with sea level change (p=0.538 r=0.121, Fig 7) and a low regression value (r\^2 =0.015). Size class distribution also demonstrated no significant relationships with either environmental variable. N. lapillus (p=0.107 r=0.381, Fig 8), M. modiolus (p=0.661 r=0.084, Fig 8), S. balanoides (p=0.535 r=0.114, Fig 8), and M. edulis (p=0.184 r=0.241, Fig 8) all had weak, non-significant relationships with temperature, as well as a low amount of variation explained by temperature (r\^2 =0.145; 0.007; 0.013; 0.058). Finally, sea level change had a weak, non-significant relationship with size class in N. lapillus (p=0.504 r=0.163, Fig 9), M. modiolus (p=0.847 r=-0.037, Fig 9), S. balanoides (p=0.471 r=0.132, Fig 9), and M. edulis (p=0.796 r=0.048, Fig 9) and explained little of the variation in distribution (r\^2 =0.026; 0.001; 0.017; 0.002).
 
 #### Invertebrates
 
@@ -507,6 +512,14 @@ model_mytilus_slr <- lm(percent ~ y_Rel200SLR_MSL_FT, data = mytilus_small_slr)
 summary(model_mytilus_slr)$r.squared
 ```
 
+### Discussion
+
+The environmental conditions of the rocky intertidal zone in the Gulf of Maine have changed over the past few decades. Average annual temperature has shown constant variation, with a possible gradual increase in the most recent years which would be in keeping with an expected warming trend connected to climate change [@madeira_thermal_2012]. The drawback of having this data as an annual average is that temperature extremes over a short period of time, which still impact survival, may be concealed by taking the mean of the year. Sea level rise, on the other hand, shows a definite increase, with levels surpassing the 2000 baseline for most of this century. This also matches the expected sea level rise brought on by climate change [@harley_impacts_2006]. Similar to the trend in temperature, size in intertidal organisms has shown variation without an easily identified trend towards larger or smaller individuals, whether in terms of size class distribution (invertebrates) or largest individuals found per year (seaweed). The complexity of factors driving changes in size makes isolating particular causes difficult, and may obscure the effect of something like temperature increase.
+
+The environmental factors explored in this study did not appear to have any impact on organism size in the intertidal zone. The distribution of average maximum length for both A. nodosum and Fucus spp. compared with sea level and temperature did not yield any significant correlation, with the exception of A. nodosum and sea level, which was driven by a single data point. Similarly, none of the four invertebrates (N. lapillus, M. modiolus, S. balanoides, and M. edulis) showed any relationship with either variable. Other studies have suggested that both rising temperature [@madeira_thermal_2012] and sea level [@kaplanis_future_2020] threaten marine organisms, although studies often focus on range shift [@perry_climate_2005] rather than size. Furthermore, water temperature has been directly linked with marine organism body size [@jaramillo_macroscale_nodate], and that has not been reflected in this study. The disparity may be a result of working with annual temperature data, which would conceal much of the variation. A heat wave which kills off disproportionately larger individuals, for example, would likely not show up in the average in spite of having had a major impact. Thus, no relationship would appear to exist. Sea level rise, instead of impacting organism size through, for example, resource limitation, might instead be affecting abundance of organisms and species composition. This has been documented in other rocky intertidal habitat [@kaplanis_future_2020], but would require further study here. 
+
+The results of this study were likely impacted by limitations in the data sources, but further avenues of research remain open.As discussed earlier, working with average annual temperature has limitations, given the possibility of substantial variation which would be balanced out in the average calculation. Because the organism data was dated by year, rather than month, this was the most specific pairing possible. Exploring a relationship between size and temperature based on monthly averages might yield more substantial results, and is worth further study. The tidal gauge collecting sea level data closest to the Isles of Shoals did not have complete data, meaning that I had to use data from Portland, Maine, which was much further away and may not have reflected sea level at the Isles of Shoals accurately. Sea level data from closer to the Isles would improve the quality of the study. Examining species abundance and community composition in comparison with accurate sea level data would produce a better picture of how the rocky intertidal ecosystem is changing with the climate.
+
 ### Citations
 
 ```{r}
@@ -516,8 +529,3 @@ summary(model_mytilus_slr)$r.squared
 #citation(package = "patchwork")
 #citation(package = "stringr")
 ```
-
-### Appendix
-
-Code repository link: 
-
